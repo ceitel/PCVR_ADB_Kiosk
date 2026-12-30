@@ -15,7 +15,9 @@ License: GNU General Public License v3.0 (GPL-3.0)
 - `PCVR_Kiosk_Meta.ps1` — current Meta kiosk engine (v3.3.0, three-state engine with debounce, clean-slate wake, streaming recovery reboot). Replaces the retired Oculus .bat script.
 
 ## Pico kiosk
-- `PCVR_Kiosk_Pico.bat` + `PCVR_Kiosk_Pico.xml` — legacy Pico 4E kiosk chain (Streaming Assistant + SteamVR checks). A PowerShell engine replacement is validated on a template station and will supersede these.
+- `PCVR-Kiosk-Pico.ps1` — current Pico kiosk engine (v1.0.6), validated on template station pod02-02 Dec 22, 2026. Replaces the retired Pico .bat chain.
+- `PCVR-Kiosk-Pico.xml` — Task Scheduler import for the Pico engine at VR user logon.
+- `PCVR-SteamVR.xml` — SteamVR keep-alive task at VR user logon, relaunches every 5 minutes if closed.
 - `PCVR_Pico_Streaming.xml` — Task Scheduler import for Pico Business Streaming at VR user logon (elevated).
 
 ## Headset reboot (Pico and Meta)
